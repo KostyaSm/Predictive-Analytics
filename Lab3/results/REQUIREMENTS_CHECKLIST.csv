@@ -1,0 +1,9 @@
+requirement,notebook,evidence
+2.1,eda.ipynb,"Качество, распределения, сезонность, корреляции, ADF, разности и решения по обработке"
+2.2,feature_engineering.ipynb,"Календарь, лаги, динамика, агрегаты, нормы, учебные классы, PCA"
+2.3,classification_training.ipynb,"Специализированный интервальный классификатор и сравнение, длина входа"
+2.4,classification_evaluation.ipynb,"Метрики, confusion, ROC OvR, сезоны/города/время, permutation importance"
+2.5,forecast_training.ipynb,"Городские/групповые модели, прямой выход 1–30, выбор по validation"
+2.6,forecast_evaluation_integration.ipynb,"Метрики по городам/горизонтам, направление, остатки и графики"
+2.7,forecast_evaluation_integration.ipynb,"Единый метод, сравнение схем, цена неверной группы, прогноз месяца"
+2.8,lab3.ipynb,"Комментарии, выводы этапов, общая таблица, инструкция и полный запуск"

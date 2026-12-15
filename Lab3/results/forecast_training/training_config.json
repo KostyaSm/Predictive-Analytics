@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "selected_models": {
+    "city__Москва": "city__Москва.joblib",
+    "city__Санкт-Петербург": "city__Санкт-Петербург.joblib",
+    "city__Сочи": "city__Сочи.joblib",
+    "city__Геленджик": "city__Геленджик.joblib",
+    "city__Благовещенск": "city__Благовещенск.joblib",
+    "city__Находка": "city__Находка.joblib",
+    "group__class_0": "group__class_0.joblib",
+    "group__class_1": "group__class_1.joblib",
+    "universal__all": "universal__all.joblib",
+    "city_learned__Находка": "city_learned__Находка.joblib",
+    "city_learned__Сочи": "city_learned__Сочи.joblib",
+    "city_learned__Благовещенск": "city_learned__Благовещенск.joblib",
+    "group_learned__class_1": "group_learned__class_1.joblib",
+    "group_learned__class_0": "group_learned__class_0.joblib",
+    "city_learned__Геленджик": "city_learned__Геленджик.joblib",
+    "city_learned__Москва": "city_learned__Москва.joblib",
+    "city_learned__Санкт-Петербург": "city_learned__Санкт-Петербург.joblib"
+  },
+  "class_mapping": {
+    "Москва": "class_0",
+    "Санкт-Петербург": "class_0",
+    "Сочи": "class_1",
+    "Геленджик": "class_1",
+    "Благовещенск": "class_0",
+    "Находка": "class_0"
+  },
+  "horizon_days": 30,
+  "trained_until": "2023-12-31",
+  "selected_on": "2024",
+  "test_evaluated": false,
+  "selection": "minimum validation MAE equally across examples and horizons; tie keeps simpler earlier candidate",
+  "seed": 42,
+  "refit_on_validation": false,
+  "model_hashes": {
+    "city__Москва": "1efb74764caf14566a870ad7b574836853fc1ea8a401b7c6064717db202d580b",
+    "city__Санкт-Петербург": "c7473e15aff0d173fd2ef307ea4ee38f2f0d129181117b3e28b5efc994f5c3a1",
+    "city__Сочи": "0ad5cca9870aa8b17d9bf486328d3f4b869393f798a40d911af0718514a84fc1",
+    "city__Геленджик": "426c85274d6373659c53f4b796dce519bedf696fa38049b328d190556ad2ca56",
+    "city__Благовещенск": "0b4415f2f5f1b7c7dc5609645a33185ad819a58fd930ca1cd320fde44598d713",
+    "city__Находка": "6541444f9bb5a70f7afe8ff249a655bb62b57925b1c64e34ccdf5b2da6ef8e85",
+    "group__class_0": "d446fd28f45eb546a2324ee75322c8fd6375b9d1e21c7c3b901fb30940b8f5bb",
+    "group__class_1": "ac7645a8119ff500950900db01d4183593cf8ab10df5df0263f38d267714aa15",
+    "universal__all": "3d9ac6c96441728784360c06ea50b0e7236bb0b19d55058930879a0ae251fbc9",
+    "city_learned__Находка": "f43106867c9dfc7095c776b98ca98c432a2852444212b797cb0f13dbf560fd11",
+    "city_learned__Сочи": "e0891b1a9883c2e8347ca290ea98f643dae8ff13367cba052b24217344aaba73",
+    "city_learned__Благовещенск": "25d14e8a4f3e19b8cdd1aa0a2fd84915aa26d53acbe6af4897920c475b89f9af",
+    "group_learned__class_1": "d999d1a4899db9bc5f481c8d7b7f9b3ca2f97abf303cbe26c9e098797f46c6ec",
+    "group_learned__class_0": "a02bd4f00ed29fe42e5f56f842eff9e5be4c7429bc00d78101a2508e472965d5",
+    "city_learned__Геленджик": "df75b3b5e1219ba570a496bc8dd041d233251f686738c7e61d1d663da504a124",
+    "city_learned__Москва": "df5630d74e49c33f9532f43139015e2e9257c38ecfe3855d6fffd96e20444b1d",
+    "city_learned__Санкт-Петербург": "dc75f006756a7f88a425c389c41684b3c18a1fde99e235d89437c11a88d78883"
+  },
+  "source_hashes": {
+    "feature_config.json": "14122b8cae54847a7a42fe29008b1492f1f3355babd20cf76984534d2beaf5a6",
+    "forecast_X.parquet": "1e2942dff1bd68e6fc48118e622d1994c8846330fcc01ebe864cdff880e99979",
+    "forecast_y.parquet": "3edf0c0791fc816730f0bffe9113bb5e209bef15016c608147c31a53b90d6c8c",
+    "forecast_metadata.csv": "a86205ac92be41789673af85e7f6d3bab13fabbb64b46c06bc2c5932f7ec7cb8",
+    "forecast_future_normal.parquet": "d3217739035ba0771c67b8457ffb1700d0040f77430f5b567cff9a122aff69e4"
+  },
+  "python": "3.13.9",
+  "versions": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0"
+  },
+  "learned_comparison_policy": "Best Ridge/RandomForest by original validation MAE, no test selection; secondary experiment"
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "cities": [
+    "Москва",
+    "Санкт-Петербург",
+    "Сочи",
+    "Геленджик",
+    "Благовещенск",
+    "Находка"
+  ],
+  "splits": {
+    "train": [
+      "2019-01-01",
+      "2023-12-31"
+    ],
+    "validation": [
+      "2024-01-01",
+      "2024-12-31"
+    ],
+    "test": [
+      "2025-01-01",
+      "2025-12-31"
+    ]
+  },
+  "horizon_days": 30,
+  "target": "daily_mean_temperature_2m",
+  "timezone": "unknown_use_source_calendar",
+  "required_hours_per_day": 24,
+  "forecast_lookback_candidates_days": [
+    30,
+    60,
+    90
+  ],
+  "comparison_history_days": 90,
+  "classification_window_candidates_days": [
+    30,
+    60,
+    90
+  ],
+  "classification_step": "nonoverlapping_within_split",
+  "forecast_step_days": 1,
+  "city_known_for_forecast": true,
+  "city_feature_for_classifier": false,
+  "class_assignment": "fit_on_2019_2023_only_min_2_cities_per_class",
+  "target_interval_rule": "all_30_targets_within_split",
+  "future_observed_covariates_allowed": false,
+  "retrain_before_test": false,
+  "test_policy": "frozen_after_validation_no_test_tuning",
+  "artifact_format": "parquet_for_daily_csv_for_windows",
+  "python": "3.13.9",
+  "versions": {
+    "pandas": "3.0.6",
+    "numpy": "2.5.3",
+    "pyarrow": "26.0.1"
+  }
+}

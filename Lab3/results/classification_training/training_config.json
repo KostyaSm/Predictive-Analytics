@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "selected_specialized_id": "interval_60_48_None",
+  "selected_baseline_id": "logistic_30_10.0",
+  "preferred_id": "interval_60_48_None",
+  "preferred_family": "RandomIntervalForest",
+  "saved_models": {
+    "specialized": "fitted\\specialized.joblib",
+    "baseline": "fitted\\baseline.joblib"
+  },
+  "validation_policy": "common endpoints of disjoint 90-day blocks in 2024; suffix windows 30/60/90",
+  "validation_examples": 24,
+  "selection_metric": "f1_macro",
+  "tie_break": [
+    "balanced_accuracy",
+    "shorter_window",
+    "fewer_intervals",
+    "candidate_id"
+  ],
+  "random_seed": 42,
+  "refit_on_validation": false,
+  "test_evaluated": false,
+  "feature_config_sha256": "14122b8cae54847a7a42fe29008b1492f1f3355babd20cf76984534d2beaf5a6",
+  "aggregate_sha256": "f85139675f7fcd9475a9de1c36888ac41a2202f2af873e6f45714e88213e9ba7",
+  "metadata_sha256": "32d1fdc1cb656a5b62161a4284515158e20b33770beb8b43b0d84514b88fc65a",
+  "sequence_sha256": {
+    "30": "878b6156f8897fe61322a2badaf152540b9ffa6658b2bb6dc8212622f2dcb2a6",
+    "60": "2e3776af2a17635c83e92388a969c2ec5a650369db40239f9a87890ccac9d2db",
+    "90": "abcc97b513f6a7d2d48a38960310e85f354304ea24de339c7967f50f40206e01"
+  },
+  "python": "3.13.9",
+  "versions": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0"
+  }
+}

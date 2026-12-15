@@ -1,0 +1,10 @@
+scope,entity,family,window_days,params,train_examples,validation_examples,MAE,RMSE,seconds,model_file
+city,Москва,SeasonalNormal,,{},1707,337,3.4022533673846507,4.427127791642445,0.0011482000118121505,city__Москва.joblib
+city,Санкт-Петербург,SeasonalNormal,,{},1707,337,3.4541698127105263,4.433892917578647,0.002073100069537759,city__Санкт-Петербург.joblib
+city,Сочи,SeasonalNormal,,{},1707,337,2.469022333268242,3.2714733021692926,0.0026793000288307667,city__Сочи.joblib
+city,Геленджик,SeasonalNormal,,{},1707,337,3.13216439971201,3.960324253014517,0.002146800048649311,city__Геленджик.joblib
+city,Благовещенск,SeasonalNormal,,{},1707,337,2.5747114829755913,3.3792865032148693,0.0020987000316381454,city__Благовещенск.joblib
+city,Находка,SeasonalNormal,,{},1707,337,2.2835898931111505,2.984542075308092,0.001785400090739131,city__Находка.joblib
+group,class_0,SeasonalNormal,,{},6828,1348,2.9286811390454797,3.8595963376427567,0.003535000025294721,group__class_0.joblib
+group,class_1,SeasonalNormal,,{},3414,674,2.800593366490126,3.632265529653734,0.0041452000150457025,group__class_1.joblib
+universal,all,Ridge,30.0,"{""alpha"": 100.0}",10242,2022,2.883928454848675,3.7887019117226273,0.2450356000335887,universal__all.joblib

@@ -1,0 +1,10 @@
+scope,entity,family,window_days,params,train_examples,validation_examples,MAE,RMSE,seconds
+city,Находка,RandomForest,30.0,"{""n_estimators"": 100, ""max_depth"": 10, ""min_samples_leaf"": 5, ""max_features"": 0.7}",1707,337,2.316422086439836,3.0722136950519445,12.009863800019957
+city,Сочи,RandomForest,30.0,"{""n_estimators"": 100, ""max_depth"": 10, ""min_samples_leaf"": 5, ""max_features"": 0.7}",1707,337,2.5090686276423098,3.308183943491091,13.221001699916087
+city,Благовещенск,RandomForest,30.0,"{""n_estimators"": 100, ""max_depth"": 10, ""min_samples_leaf"": 5, ""max_features"": 0.7}",1707,337,2.6692708253930015,3.457010767887382,12.657626000000164
+group,class_1,RandomForest,30.0,"{""n_estimators"": 100, ""max_depth"": 10, ""min_samples_leaf"": 5, ""max_features"": 0.7}",3414,674,2.8148601049601933,3.639115202159003,30.056952700018883
+universal,all,Ridge,30.0,"{""alpha"": 100.0}",10242,2022,2.883928454848675,3.7887019117226273,0.2450356000335887
+group,class_0,RandomForest,30.0,"{""n_estimators"": 100, ""max_depth"": 10, ""min_samples_leaf"": 5, ""max_features"": 0.7}",6828,1348,2.958906664559909,3.8617841549344396,66.91953949991148
+city,Геленджик,Ridge,30.0,"{""alpha"": 100.0}",1707,337,3.1727456972394257,4.143214417442892,0.05562350002583116
+city,Москва,RandomForest,30.0,"{""n_estimators"": 100, ""max_depth"": 10, ""min_samples_leaf"": 5, ""max_features"": 0.7}",1707,337,3.6719975461881162,4.632039388125062,13.395916700013913
+city,Санкт-Петербург,Ridge,30.0,"{""alpha"": 100.0}",1707,337,3.805327852163317,4.7708698720558225,0.06126690004020929

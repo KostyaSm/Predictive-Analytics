@@ -1,0 +1,8 @@
+notebook,seconds,status
+eda.ipynb,104.96854320005514,ok
+experiment_protocol.ipynb,14.604633399983868,ok
+feature_engineering.ipynb,174.55405869998503,ok
+classification_training.ipynb,14.522014500107616,ok
+classification_evaluation.ipynb,12.848731400095858,ok
+forecast_training.ipynb,844.9999521999853,ok
+forecast_evaluation_integration.ipynb,30.59754129999783,ok

@@ -1,0 +1,4 @@
+candidate_id,family,window_days,params,train_windows,validation_windows,f1_macro,accuracy,balanced_accuracy,fit_seconds,predict_seconds,complexity
+interval_60_48_None,RandomIntervalForest,60,"{""n_intervals"": 48, ""max_depth"": null, ""n_estimators"": 200, ""min_samples_leaf"": 2, ""seed"": 42}",180,24,1.0,1.0,1.0,0.562686700024642,0.021705699968151748,48
+logistic_30_10.0,LogisticRegression,30,"{""C"": 10.0}",360,24,0.9544592030360531,0.9583333333333334,0.96875,0.03325650002807379,0.004023600020445883,0
+dummy_30,Dummy,30,{},360,24,0.4,0.6666666666666666,0.5,0.0006741000106558204,5.709996912628412e-05,0
