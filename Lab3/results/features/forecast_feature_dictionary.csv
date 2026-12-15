@@ -1,0 +1,278 @@
+feature,group,required_days,available_at
+temperature_2m__current,Текущее завершённое наблюдение,1.0,После окончания origin
+relative_humidity_2m__current,Текущее завершённое наблюдение,1.0,После окончания origin
+precipitation__current,Текущее завершённое наблюдение,1.0,После окончания origin
+rain__current,Текущее завершённое наблюдение,1.0,После окончания origin
+snowfall__current,Текущее завершённое наблюдение,1.0,После окончания origin
+wind_speed_10m__current,Текущее завершённое наблюдение,1.0,После окончания origin
+surface_pressure__current,Текущее завершённое наблюдение,1.0,После окончания origin
+wind_speed_10m_max__current,Текущее завершённое наблюдение,1.0,После окончания origin
+temperature_2m__lag_1,Лаг,2.0,После окончания origin
+relative_humidity_2m__lag_1,Лаг,2.0,После окончания origin
+precipitation__lag_1,Лаг,2.0,После окончания origin
+rain__lag_1,Лаг,2.0,После окончания origin
+snowfall__lag_1,Лаг,2.0,После окончания origin
+wind_speed_10m__lag_1,Лаг,2.0,После окончания origin
+surface_pressure__lag_1,Лаг,2.0,После окончания origin
+wind_speed_10m_max__lag_1,Лаг,2.0,После окончания origin
+temperature_2m__lag_2,Лаг,3.0,После окончания origin
+relative_humidity_2m__lag_2,Лаг,3.0,После окончания origin
+precipitation__lag_2,Лаг,3.0,После окончания origin
+rain__lag_2,Лаг,3.0,После окончания origin
+snowfall__lag_2,Лаг,3.0,После окончания origin
+wind_speed_10m__lag_2,Лаг,3.0,После окончания origin
+surface_pressure__lag_2,Лаг,3.0,После окончания origin
+wind_speed_10m_max__lag_2,Лаг,3.0,После окончания origin
+temperature_2m__lag_3,Лаг,4.0,После окончания origin
+relative_humidity_2m__lag_3,Лаг,4.0,После окончания origin
+precipitation__lag_3,Лаг,4.0,После окончания origin
+rain__lag_3,Лаг,4.0,После окончания origin
+snowfall__lag_3,Лаг,4.0,После окончания origin
+wind_speed_10m__lag_3,Лаг,4.0,После окончания origin
+surface_pressure__lag_3,Лаг,4.0,После окончания origin
+wind_speed_10m_max__lag_3,Лаг,4.0,После окончания origin
+temperature_2m__lag_7,Лаг,8.0,После окончания origin
+relative_humidity_2m__lag_7,Лаг,8.0,После окончания origin
+precipitation__lag_7,Лаг,8.0,После окончания origin
+rain__lag_7,Лаг,8.0,После окончания origin
+snowfall__lag_7,Лаг,8.0,После окончания origin
+wind_speed_10m__lag_7,Лаг,8.0,После окончания origin
+surface_pressure__lag_7,Лаг,8.0,После окончания origin
+wind_speed_10m_max__lag_7,Лаг,8.0,После окончания origin
+temperature_2m__lag_14,Лаг,15.0,После окончания origin
+relative_humidity_2m__lag_14,Лаг,15.0,После окончания origin
+precipitation__lag_14,Лаг,15.0,После окончания origin
+rain__lag_14,Лаг,15.0,После окончания origin
+snowfall__lag_14,Лаг,15.0,После окончания origin
+wind_speed_10m__lag_14,Лаг,15.0,После окончания origin
+surface_pressure__lag_14,Лаг,15.0,После окончания origin
+wind_speed_10m_max__lag_14,Лаг,15.0,После окончания origin
+temperature_2m__lag_30,Лаг,31.0,После окончания origin
+relative_humidity_2m__lag_30,Лаг,31.0,После окончания origin
+precipitation__lag_30,Лаг,31.0,После окончания origin
+rain__lag_30,Лаг,31.0,После окончания origin
+snowfall__lag_30,Лаг,31.0,После окончания origin
+wind_speed_10m__lag_30,Лаг,31.0,После окончания origin
+surface_pressure__lag_30,Лаг,31.0,После окончания origin
+wind_speed_10m_max__lag_30,Лаг,31.0,После окончания origin
+temperature_2m__lag_60,Лаг,61.0,После окончания origin
+relative_humidity_2m__lag_60,Лаг,61.0,После окончания origin
+precipitation__lag_60,Лаг,61.0,После окончания origin
+rain__lag_60,Лаг,61.0,После окончания origin
+snowfall__lag_60,Лаг,61.0,После окончания origin
+wind_speed_10m__lag_60,Лаг,61.0,После окончания origin
+surface_pressure__lag_60,Лаг,61.0,После окончания origin
+wind_speed_10m_max__lag_60,Лаг,61.0,После окончания origin
+temperature_2m__lag_89,Лаг,90.0,После окончания origin
+relative_humidity_2m__lag_89,Лаг,90.0,После окончания origin
+precipitation__lag_89,Лаг,90.0,После окончания origin
+rain__lag_89,Лаг,90.0,После окончания origin
+snowfall__lag_89,Лаг,90.0,После окончания origin
+wind_speed_10m__lag_89,Лаг,90.0,После окончания origin
+surface_pressure__lag_89,Лаг,90.0,После окончания origin
+wind_speed_10m_max__lag_89,Лаг,90.0,После окончания origin
+temperature_2m__roll_mean_3,Скользящая статистика,3.0,После окончания origin
+relative_humidity_2m__roll_mean_3,Скользящая статистика,3.0,После окончания origin
+precipitation__roll_mean_3,Скользящая статистика,3.0,После окончания origin
+rain__roll_mean_3,Скользящая статистика,3.0,После окончания origin
+snowfall__roll_mean_3,Скользящая статистика,3.0,После окончания origin
+wind_speed_10m__roll_mean_3,Скользящая статистика,3.0,После окончания origin
+surface_pressure__roll_mean_3,Скользящая статистика,3.0,После окончания origin
+wind_speed_10m_max__roll_mean_3,Скользящая статистика,3.0,После окончания origin
+temperature_2m__roll_std_3,Скользящая статистика,3.0,После окончания origin
+relative_humidity_2m__roll_std_3,Скользящая статистика,3.0,После окончания origin
+precipitation__roll_std_3,Скользящая статистика,3.0,После окончания origin
+rain__roll_std_3,Скользящая статистика,3.0,После окончания origin
+snowfall__roll_std_3,Скользящая статистика,3.0,После окончания origin
+wind_speed_10m__roll_std_3,Скользящая статистика,3.0,После окончания origin
+surface_pressure__roll_std_3,Скользящая статистика,3.0,После окончания origin
+wind_speed_10m_max__roll_std_3,Скользящая статистика,3.0,После окончания origin
+temperature_2m__roll_min_3,Скользящая статистика,3.0,После окончания origin
+relative_humidity_2m__roll_min_3,Скользящая статистика,3.0,После окончания origin
+precipitation__roll_min_3,Скользящая статистика,3.0,После окончания origin
+rain__roll_min_3,Скользящая статистика,3.0,После окончания origin
+snowfall__roll_min_3,Скользящая статистика,3.0,После окончания origin
+wind_speed_10m__roll_min_3,Скользящая статистика,3.0,После окончания origin
+surface_pressure__roll_min_3,Скользящая статистика,3.0,После окончания origin
+wind_speed_10m_max__roll_min_3,Скользящая статистика,3.0,После окончания origin
+temperature_2m__roll_max_3,Скользящая статистика,3.0,После окончания origin
+relative_humidity_2m__roll_max_3,Скользящая статистика,3.0,После окончания origin
+precipitation__roll_max_3,Скользящая статистика,3.0,После окончания origin
+rain__roll_max_3,Скользящая статистика,3.0,После окончания origin
+snowfall__roll_max_3,Скользящая статистика,3.0,После окончания origin
+wind_speed_10m__roll_max_3,Скользящая статистика,3.0,После окончания origin
+surface_pressure__roll_max_3,Скользящая статистика,3.0,После окончания origin
+wind_speed_10m_max__roll_max_3,Скользящая статистика,3.0,После окончания origin
+temperature_2m__roll_mean_7,Скользящая статистика,7.0,После окончания origin
+relative_humidity_2m__roll_mean_7,Скользящая статистика,7.0,После окончания origin
+precipitation__roll_mean_7,Скользящая статистика,7.0,После окончания origin
+rain__roll_mean_7,Скользящая статистика,7.0,После окончания origin
+snowfall__roll_mean_7,Скользящая статистика,7.0,После окончания origin
+wind_speed_10m__roll_mean_7,Скользящая статистика,7.0,После окончания origin
+surface_pressure__roll_mean_7,Скользящая статистика,7.0,После окончания origin
+wind_speed_10m_max__roll_mean_7,Скользящая статистика,7.0,После окончания origin
+temperature_2m__roll_std_7,Скользящая статистика,7.0,После окончания origin
+relative_humidity_2m__roll_std_7,Скользящая статистика,7.0,После окончания origin
+precipitation__roll_std_7,Скользящая статистика,7.0,После окончания origin
+rain__roll_std_7,Скользящая статистика,7.0,После окончания origin
+snowfall__roll_std_7,Скользящая статистика,7.0,После окончания origin
+wind_speed_10m__roll_std_7,Скользящая статистика,7.0,После окончания origin
+surface_pressure__roll_std_7,Скользящая статистика,7.0,После окончания origin
+wind_speed_10m_max__roll_std_7,Скользящая статистика,7.0,После окончания origin
+temperature_2m__roll_min_7,Скользящая статистика,7.0,После окончания origin
+relative_humidity_2m__roll_min_7,Скользящая статистика,7.0,После окончания origin
+precipitation__roll_min_7,Скользящая статистика,7.0,После окончания origin
+rain__roll_min_7,Скользящая статистика,7.0,После окончания origin
+snowfall__roll_min_7,Скользящая статистика,7.0,После окончания origin
+wind_speed_10m__roll_min_7,Скользящая статистика,7.0,После окончания origin
+surface_pressure__roll_min_7,Скользящая статистика,7.0,После окончания origin
+wind_speed_10m_max__roll_min_7,Скользящая статистика,7.0,После окончания origin
+temperature_2m__roll_max_7,Скользящая статистика,7.0,После окончания origin
+relative_humidity_2m__roll_max_7,Скользящая статистика,7.0,После окончания origin
+precipitation__roll_max_7,Скользящая статистика,7.0,После окончания origin
+rain__roll_max_7,Скользящая статистика,7.0,После окончания origin
+snowfall__roll_max_7,Скользящая статистика,7.0,После окончания origin
+wind_speed_10m__roll_max_7,Скользящая статистика,7.0,После окончания origin
+surface_pressure__roll_max_7,Скользящая статистика,7.0,После окончания origin
+wind_speed_10m_max__roll_max_7,Скользящая статистика,7.0,После окончания origin
+temperature_2m__roll_mean_14,Скользящая статистика,14.0,После окончания origin
+relative_humidity_2m__roll_mean_14,Скользящая статистика,14.0,После окончания origin
+precipitation__roll_mean_14,Скользящая статистика,14.0,После окончания origin
+rain__roll_mean_14,Скользящая статистика,14.0,После окончания origin
+snowfall__roll_mean_14,Скользящая статистика,14.0,После окончания origin
+wind_speed_10m__roll_mean_14,Скользящая статистика,14.0,После окончания origin
+surface_pressure__roll_mean_14,Скользящая статистика,14.0,После окончания origin
+wind_speed_10m_max__roll_mean_14,Скользящая статистика,14.0,После окончания origin
+temperature_2m__roll_std_14,Скользящая статистика,14.0,После окончания origin
+relative_humidity_2m__roll_std_14,Скользящая статистика,14.0,После окончания origin
+precipitation__roll_std_14,Скользящая статистика,14.0,После окончания origin
+rain__roll_std_14,Скользящая статистика,14.0,После окончания origin
+snowfall__roll_std_14,Скользящая статистика,14.0,После окончания origin
+wind_speed_10m__roll_std_14,Скользящая статистика,14.0,После окончания origin
+surface_pressure__roll_std_14,Скользящая статистика,14.0,После окончания origin
+wind_speed_10m_max__roll_std_14,Скользящая статистика,14.0,После окончания origin
+temperature_2m__roll_min_14,Скользящая статистика,14.0,После окончания origin
+relative_humidity_2m__roll_min_14,Скользящая статистика,14.0,После окончания origin
+precipitation__roll_min_14,Скользящая статистика,14.0,После окончания origin
+rain__roll_min_14,Скользящая статистика,14.0,После окончания origin
+snowfall__roll_min_14,Скользящая статистика,14.0,После окончания origin
+wind_speed_10m__roll_min_14,Скользящая статистика,14.0,После окончания origin
+surface_pressure__roll_min_14,Скользящая статистика,14.0,После окончания origin
+wind_speed_10m_max__roll_min_14,Скользящая статистика,14.0,После окончания origin
+temperature_2m__roll_max_14,Скользящая статистика,14.0,После окончания origin
+relative_humidity_2m__roll_max_14,Скользящая статистика,14.0,После окончания origin
+precipitation__roll_max_14,Скользящая статистика,14.0,После окончания origin
+rain__roll_max_14,Скользящая статистика,14.0,После окончания origin
+snowfall__roll_max_14,Скользящая статистика,14.0,После окончания origin
+wind_speed_10m__roll_max_14,Скользящая статистика,14.0,После окончания origin
+surface_pressure__roll_max_14,Скользящая статистика,14.0,После окончания origin
+wind_speed_10m_max__roll_max_14,Скользящая статистика,14.0,После окончания origin
+temperature_2m__roll_mean_30,Скользящая статистика,30.0,После окончания origin
+relative_humidity_2m__roll_mean_30,Скользящая статистика,30.0,После окончания origin
+precipitation__roll_mean_30,Скользящая статистика,30.0,После окончания origin
+rain__roll_mean_30,Скользящая статистика,30.0,После окончания origin
+snowfall__roll_mean_30,Скользящая статистика,30.0,После окончания origin
+wind_speed_10m__roll_mean_30,Скользящая статистика,30.0,После окончания origin
+surface_pressure__roll_mean_30,Скользящая статистика,30.0,После окончания origin
+wind_speed_10m_max__roll_mean_30,Скользящая статистика,30.0,После окончания origin
+temperature_2m__roll_std_30,Скользящая статистика,30.0,После окончания origin
+relative_humidity_2m__roll_std_30,Скользящая статистика,30.0,После окончания origin
+precipitation__roll_std_30,Скользящая статистика,30.0,После окончания origin
+rain__roll_std_30,Скользящая статистика,30.0,После окончания origin
+snowfall__roll_std_30,Скользящая статистика,30.0,После окончания origin
+wind_speed_10m__roll_std_30,Скользящая статистика,30.0,После окончания origin
+surface_pressure__roll_std_30,Скользящая статистика,30.0,После окончания origin
+wind_speed_10m_max__roll_std_30,Скользящая статистика,30.0,После окончания origin
+temperature_2m__roll_min_30,Скользящая статистика,30.0,После окончания origin
+relative_humidity_2m__roll_min_30,Скользящая статистика,30.0,После окончания origin
+precipitation__roll_min_30,Скользящая статистика,30.0,После окончания origin
+rain__roll_min_30,Скользящая статистика,30.0,После окончания origin
+snowfall__roll_min_30,Скользящая статистика,30.0,После окончания origin
+wind_speed_10m__roll_min_30,Скользящая статистика,30.0,После окончания origin
+surface_pressure__roll_min_30,Скользящая статистика,30.0,После окончания origin
+wind_speed_10m_max__roll_min_30,Скользящая статистика,30.0,После окончания origin
+temperature_2m__roll_max_30,Скользящая статистика,30.0,После окончания origin
+relative_humidity_2m__roll_max_30,Скользящая статистика,30.0,После окончания origin
+precipitation__roll_max_30,Скользящая статистика,30.0,После окончания origin
+rain__roll_max_30,Скользящая статистика,30.0,После окончания origin
+snowfall__roll_max_30,Скользящая статистика,30.0,После окончания origin
+wind_speed_10m__roll_max_30,Скользящая статистика,30.0,После окончания origin
+surface_pressure__roll_max_30,Скользящая статистика,30.0,После окончания origin
+wind_speed_10m_max__roll_max_30,Скользящая статистика,30.0,После окончания origin
+temperature_2m__roll_mean_60,Скользящая статистика,60.0,После окончания origin
+relative_humidity_2m__roll_mean_60,Скользящая статистика,60.0,После окончания origin
+precipitation__roll_mean_60,Скользящая статистика,60.0,После окончания origin
+rain__roll_mean_60,Скользящая статистика,60.0,После окончания origin
+snowfall__roll_mean_60,Скользящая статистика,60.0,После окончания origin
+wind_speed_10m__roll_mean_60,Скользящая статистика,60.0,После окончания origin
+surface_pressure__roll_mean_60,Скользящая статистика,60.0,После окончания origin
+wind_speed_10m_max__roll_mean_60,Скользящая статистика,60.0,После окончания origin
+temperature_2m__roll_std_60,Скользящая статистика,60.0,После окончания origin
+relative_humidity_2m__roll_std_60,Скользящая статистика,60.0,После окончания origin
+precipitation__roll_std_60,Скользящая статистика,60.0,После окончания origin
+rain__roll_std_60,Скользящая статистика,60.0,После окончания origin
+snowfall__roll_std_60,Скользящая статистика,60.0,После окончания origin
+wind_speed_10m__roll_std_60,Скользящая статистика,60.0,После окончания origin
+surface_pressure__roll_std_60,Скользящая статистика,60.0,После окончания origin
+wind_speed_10m_max__roll_std_60,Скользящая статистика,60.0,После окончания origin
+temperature_2m__roll_min_60,Скользящая статистика,60.0,После окончания origin
+relative_humidity_2m__roll_min_60,Скользящая статистика,60.0,После окончания origin
+precipitation__roll_min_60,Скользящая статистика,60.0,После окончания origin
+rain__roll_min_60,Скользящая статистика,60.0,После окончания origin
+snowfall__roll_min_60,Скользящая статистика,60.0,После окончания origin
+wind_speed_10m__roll_min_60,Скользящая статистика,60.0,После окончания origin
+surface_pressure__roll_min_60,Скользящая статистика,60.0,После окончания origin
+wind_speed_10m_max__roll_min_60,Скользящая статистика,60.0,После окончания origin
+temperature_2m__roll_max_60,Скользящая статистика,60.0,После окончания origin
+relative_humidity_2m__roll_max_60,Скользящая статистика,60.0,После окончания origin
+precipitation__roll_max_60,Скользящая статистика,60.0,После окончания origin
+rain__roll_max_60,Скользящая статистика,60.0,После окончания origin
+snowfall__roll_max_60,Скользящая статистика,60.0,После окончания origin
+wind_speed_10m__roll_max_60,Скользящая статистика,60.0,После окончания origin
+surface_pressure__roll_max_60,Скользящая статистика,60.0,После окончания origin
+wind_speed_10m_max__roll_max_60,Скользящая статистика,60.0,После окончания origin
+temperature_2m__roll_mean_90,Скользящая статистика,90.0,После окончания origin
+relative_humidity_2m__roll_mean_90,Скользящая статистика,90.0,После окончания origin
+precipitation__roll_mean_90,Скользящая статистика,90.0,После окончания origin
+rain__roll_mean_90,Скользящая статистика,90.0,После окончания origin
+snowfall__roll_mean_90,Скользящая статистика,90.0,После окончания origin
+wind_speed_10m__roll_mean_90,Скользящая статистика,90.0,После окончания origin
+surface_pressure__roll_mean_90,Скользящая статистика,90.0,После окончания origin
+wind_speed_10m_max__roll_mean_90,Скользящая статистика,90.0,После окончания origin
+temperature_2m__roll_std_90,Скользящая статистика,90.0,После окончания origin
+relative_humidity_2m__roll_std_90,Скользящая статистика,90.0,После окончания origin
+precipitation__roll_std_90,Скользящая статистика,90.0,После окончания origin
+rain__roll_std_90,Скользящая статистика,90.0,После окончания origin
+snowfall__roll_std_90,Скользящая статистика,90.0,После окончания origin
+wind_speed_10m__roll_std_90,Скользящая статистика,90.0,После окончания origin
+surface_pressure__roll_std_90,Скользящая статистика,90.0,После окончания origin
+wind_speed_10m_max__roll_std_90,Скользящая статистика,90.0,После окончания origin
+temperature_2m__roll_min_90,Скользящая статистика,90.0,После окончания origin
+relative_humidity_2m__roll_min_90,Скользящая статистика,90.0,После окончания origin
+precipitation__roll_min_90,Скользящая статистика,90.0,После окончания origin
+rain__roll_min_90,Скользящая статистика,90.0,После окончания origin
+snowfall__roll_min_90,Скользящая статистика,90.0,После окончания origin
+wind_speed_10m__roll_min_90,Скользящая статистика,90.0,После окончания origin
+surface_pressure__roll_min_90,Скользящая статистика,90.0,После окончания origin
+wind_speed_10m_max__roll_min_90,Скользящая статистика,90.0,После окончания origin
+temperature_2m__roll_max_90,Скользящая статистика,90.0,После окончания origin
+relative_humidity_2m__roll_max_90,Скользящая статистика,90.0,После окончания origin
+precipitation__roll_max_90,Скользящая статистика,90.0,После окончания origin
+rain__roll_max_90,Скользящая статистика,90.0,После окончания origin
+snowfall__roll_max_90,Скользящая статистика,90.0,После окончания origin
+wind_speed_10m__roll_max_90,Скользящая статистика,90.0,После окончания origin
+surface_pressure__roll_max_90,Скользящая статистика,90.0,После окончания origin
+wind_speed_10m_max__roll_max_90,Скользящая статистика,90.0,После окончания origin
+temperature_delta_1,Динамика,2.0,После окончания origin
+temperature_acceleration,Динамика,3.0,После окончания origin
+pressure_delta_1,Динамика,2.0,После окончания origin
+pressure_rate_1,Динамика,2.0,После окончания origin
+calendar__weekday,Календарь,0.0,После окончания origin
+calendar__day,Календарь,0.0,После окончания origin
+calendar__month,Календарь,0.0,После окончания origin
+calendar__season,Календарь,0.0,После окончания origin
+calendar__year,Календарь,0.0,После окончания origin
+calendar__month_sin,Календарь,0.0,После окончания origin
+calendar__month_cos,Календарь,0.0,После окончания origin
+temperature_climate_normal,Норма по предыдущим train-годам,,После окончания origin
+temperature_anomaly_to_normal,Норма по предыдущим train-годам,,После окончания origin

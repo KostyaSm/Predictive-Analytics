@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "source_protocol_sha256": "e565038d41c08ba297df4464d0f05953dc00977b0d0113db6391b7aa8d851bc0",
+  "lags": [
+    1,
+    2,
+    3,
+    7,
+    14,
+    30,
+    60,
+    89
+  ],
+  "rolling_windows": [
+    3,
+    7,
+    14,
+    30,
+    60,
+    90
+  ],
+  "signals": [
+    "temperature_2m",
+    "relative_humidity_2m",
+    "precipitation",
+    "rain",
+    "snowfall",
+    "wind_speed_10m",
+    "surface_pressure",
+    "wind_speed_10m_max"
+  ],
+  "bootstrap_seed": 42,
+  "bootstrap_repeats": 50,
+  "class_mapping": {
+    "Москва": "class_0",
+    "Санкт-Петербург": "class_0",
+    "Сочи": "class_1",
+    "Геленджик": "class_1",
+    "Благовещенск": "class_0",
+    "Находка": "class_0"
+  },
+  "classes_train_end": "2023-12-31",
+  "class_profile": "12 monthly temperatures + 12 monthly precipitation sums, standardized",
+  "class_method": "exhaustive constrained minimum SSE per k; max silhouette for k=2,3",
+  "norm_policy": "previous complete years, max 2023; Feb29 average Feb28/Mar01",
+  "classifier_excludes": [
+    "city",
+    "city_climate_normal"
+  ],
+  "feature_selection": "No supervised selection; train constants excluded only for PCA"
+}
