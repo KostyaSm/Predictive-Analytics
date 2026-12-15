@@ -1,0 +1,13 @@
+city,feature,sum,count
+Благовещенск,precipitation,7,2557
+Благовещенск,wind_speed_10m,15,2557
+Геленджик,precipitation,8,2557
+Геленджик,wind_speed_10m,15,2557
+Москва,precipitation,9,2557
+Москва,wind_speed_10m,17,2557
+Находка,precipitation,8,2557
+Находка,wind_speed_10m,16,2557
+Санкт-Петербург,precipitation,14,2557
+Санкт-Петербург,wind_speed_10m,15,2557
+Сочи,precipitation,15,2557
+Сочи,wind_speed_10m,13,2557

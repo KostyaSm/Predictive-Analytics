@@ -1,0 +1,3 @@
+error,n,extra_mae_vs_city,extra_mae_vs_oracle,learned_extra_mae_vs_oracle
+False,1910,0.0,0.0,0.0
+True,106,0.0,0.0,-0.05067136589610727

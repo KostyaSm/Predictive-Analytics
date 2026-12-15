@@ -1,0 +1,3 @@
+metric,difference,bootstrap_low,bootstrap_high,block_days,repeats
+MAE integrated minus city,0.0,0.0,0.0,30,300
+MAE integrated_learned minus city_learned,-0.14530641388615026,-0.21257869170862606,-0.07133824892736366,30,300
